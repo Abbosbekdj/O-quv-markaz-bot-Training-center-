@@ -1,0 +1,24 @@
+# Maxfiy ma'lumotlar (bot tokeni va h.k.)
+.env
+.env.*
+!.env.example
+
+# Ma'lumotlar bazasi: o'quvchilarning shaxsiy ma'lumotlari bor!
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Zaxira nusxalar va loglar
+backups/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Muharrir
+.vscode/
+.idea/
